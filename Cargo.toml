@@ -1,0 +1,19 @@
+[package]
+name = "dotop-numbers"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+publish = false
+license-file = "LICENSE"
+description = "Large numbers for the graphs of dotop"
+
+[[bin]]
+name = "dotop-module-numbers" # the name that dotop looks for
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
